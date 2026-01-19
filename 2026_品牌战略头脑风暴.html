@@ -1,0 +1,1526 @@
+<html lang="zh-CN"><head><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjI2NmM5YTIxZDM4NGQzZmU0OGMyZjNhYjNiZmE1NjQ0Yzk0ZmY3Y2UiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMDk1MTgzMjc2ODM3MTYyMzMwNCIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc0YTAzNmE1NDZiYzAxMTRfc3RyYXRlZ2ljX3BsYW5fMjAyNi5odG1sLTI2NSJ9LCJleHAiOjE3Njg3OTY2NzYsImlhdCI6MTc2ODc5MzA3NiwiYWxnIjoiUlMyNTYifQ.I8ER4llu_XZeLz-8J4HXnbuctJg7h1N4M4aKKe69jGmGWTX987vS4zXREPnzgEr5muHIhLbHxK-b8UhaslovqW0KW2w88reLG4wqxXmALfugtGIehzEu1t9FnFM7jBQmD4Gs1bacv1aQtvBNRHL1_nGtsCv-CRJIbZJbCh_aQ2ptkTktuWi8uDtZRenv8KqgNHbohGoXU6JSrSqx_HklTXlKe2tiRr4OE9cjjAVIZfGzSoDxUTcRHJRAjX4uv5mDzE0vaYWjMgGIjbQFBMjIUelHspjnHYnoW9VwJb4h0YJDJbNU9Pi9x8LiNffFiHCyvEdsjc9d2BxG_g-n3LeBSw","c_74a036a546bc0114_strategic_plan_2026.html-265")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026战略复盘与规划——头脑风暴</title>
+    <!-- 使用现代化的无衬线字体库 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;family=Noto+Sans+SC:wght@300;400;700&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #F8F9FA;
+            --slide-bg: #FFFFFF;
+            --primary: #1A1A1A; /* 极致黑 */
+            --accent: #B22222; /* 沉稳红 */
+            --text-main: #333333;
+            --text-sub: #666666;
+            --border: #E5E5E5;
+            --highlight: rgba(178, 34, 34, 0.05);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans SC', sans-serif;
+            background-color: #111;
+            color: var(--text-main);
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 幻灯片容器 */
+        .deck-container {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            background: var(--bg);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            padding: 60px 80px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            display: flex;
+            flex-direction: column;
+            background: var(--slide-bg);
+            overflow-y: auto;
+        }
+
+        .slide.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* 标题设计 */
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+            color: var(--primary);
+            margin-bottom: 40px;
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        h1::before {
+            content: '';
+            width: 40px;
+            height: 4px;
+            background: var(--accent);
+            position: absolute;
+            bottom: -15px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin: 30px 0 15px 0;
+            letter-spacing: 1px;
+        }
+
+        /* 文本内容 */
+        p, li {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--text-main);
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li { margin-bottom: 10px; }
+
+        .highlight-bold {
+            font-weight: 700;
+            color: #000;
+            background: linear-gradient(120deg, rgba(178, 34, 34, 0.1) 0%, rgba(178, 34, 34, 0.1) 100%);
+            padding: 0 2px;
+        }
+
+        /* 布局组件 */
+        .content-card {
+            background: #FAFAFA;
+            border: 1px solid var(--border);
+            padding: 30px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        /* 时间线美化 */
+        .timeline-container {
+            border-left: 1px solid var(--border);
+            margin-left: 10px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .timeline-item {
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            width: 10px;
+            height: 10px;
+            background: var(--accent);
+            position: absolute;
+            left: -35.5px;
+            top: 8px;
+            border-radius: 50%;
+        }
+
+        .stage-label {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .action-chip {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 2px 10px;
+            border-radius: 2px;
+            font-size: 0.85rem;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+
+        /* 封面 */
+        .slide.cover {
+            justify-content: center;
+            align-items: flex-start;
+            background: #111;
+            color: white;
+        }
+
+        .slide.cover h1 {
+            color: white;
+            font-size: 4.5rem;
+            border: none;
+            margin-bottom: 10px;
+        }
+
+        .slide.cover h1::before { display: none; }
+
+        .slide.cover h2 {
+            color: #888;
+            font-weight: 300;
+            font-size: 1.5rem;
+            margin-bottom: 60px;
+        }
+
+        .download-btn {
+            background: transparent;
+            color: white;
+            border: 1px solid #444;
+            padding: 12px 24px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .download-btn:hover {
+            background: white;
+            color: black;
+            border-color: white;
+        }
+
+        /* 导航 */
+        .nav-footer {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            z-index: 100;
+        }
+
+        .nav-btn {
+            background: white;
+            border: 1px solid var(--border);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+
+        .nav-btn:hover {
+            border-color: var(--primary);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .progress-indicator {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: var(--accent);
+            z-index: 1000;
+            transition: width 0.3s ease;
+        }
+
+        .slide-count {
+            font-size: 0.9rem;
+            color: #999;
+            font-family: 'Inter';
+        }
+
+        /* 表格重塑 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th {
+            text-align: left;
+            padding: 15px;
+            border-bottom: 2px solid var(--primary);
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        .vs-grid {
+            display: grid;
+            grid-template-columns: 1fr 1px 1fr;
+            gap: 40px;
+            align-items: stretch;
+        }
+
+        .vs-divider {
+            background: var(--border);
+            width: 1px;
+        }
+
+        /* 品牌卡片设计 */
+        .brand-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .brand-item {
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 8px;
+            background: #fff;
+        }
+        .brand-tag {
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        @media print {
+            .slide { position: relative; opacity: 1; visibility: visible; page-break-after: always; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="progress-indicator" id="progress" style="width: 3.57143%;"></div>
+
+    <div class="deck-container" id="deck">
+        
+        <!-- COVER -->
+        <div class="slide cover active">
+            <p style="color: var(--accent); letter-spacing: 4px; font-weight: 600; margin-bottom: 20px;">STRATEGIC SESSION 2026</p>
+            <h1>战略复盘与规划</h1>
+            <h2>2026年度品牌头脑风暴会议文稿</h2>
+            <div style="display: flex; gap: 20px;">
+                <button class="download-btn" onclick="downloadHTML()">作者：谢越</button>
+            </div>
+        </div>
+
+        <!-- 01 REVIEW -->
+        <div class="slide">
+            <h1>一、复盘过去3年，我们做对了什么</h1>
+            <h3>📅 2023年：摸索与转型</h3>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="stage-label">阶段特征（2023.3–12）</div>
+                    <p>疫情结束。
+                        品类开始尝试转型到 active wear 精品。学习摸索社媒。尝试有缝/瑜伽/网球裙/T恤。</p>
+                    <div style="margin-top:15px;">
+                        <span class="action-chip">团队</span>
+                        <p style="font-weight:600; display:inline;">万小燕入职（5月）</p>
+                    </div>
+                    <div>
+                        <span class="action-chip">团队</span>
+                        <p style="font-weight:600; display:inline;">关楚烔入职（10月）</p>
+                    </div>
+                    <div>
+                        <span class="action-chip">成果</span>
+                        <p style="font-weight:600;display:inline;">黑五美背 jumpsuit 成 TikTok 爆款</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>一、复盘过去3年，做对了什么</h1>
+            <h3>📅 2024年：聚焦与成型</h3>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="stage-label">阶段特征（2024.1–12）</div>
+                    <p>品类：完全确定专注在无痕文胸方向。社媒团队成型，组建起了5个小组团队。社媒团队组建：四部（2组）、五部（3组）。品类外部人员的引进。</p>
+                    <div style="margin-top:15px;">
+                        <span class="action-chip">人员变动</span>
+                        <p style=" display:inline;">万小燕离职（7月）</p>
+                    </div>
+                    <div>
+                        <span class="action-chip">人员变动</span>
+                        <p style=" display:inline;">关楚烔离职（12月）</p>
+                    </div>
+                    <div>
+                        <span class="action-chip">成果</span>
+                        <p style="font-weight:600;display:inline;">果冻和波浪成功成为爆款。</p>
+                    </div>
+                <div>
+                        <span class="action-chip">成果</span>
+                        <p style="font-weight:600;display:inline;">Vertvie &amp; OEAK 在 Amazon 盈利（11-12月）。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>一、复盘过去3年，做对了什么</h1>
+            <h3>📅 2025年：爆发与深化</h3>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="stage-label">阶段特征（2025.1–12）</div>
+                    <p>深化社媒推广。精准开款（宝石领成功）。</p>
+                    <div style="margin-top:15px;">
+                        <span class="action-chip">成果</span>
+                        <p style="font-weight:700; color:var(--accent); display:inline;">OEAK TikTok月销百万美金（3-4月）</p>
+                    </div>
+                <div style="margin-top:15px;">
+                        <span class="action-chip">成果</span>
+                        <p style="font-weight:700; color:var(--accent); display:inline;">Letsjoli 开始盈利，上百万美金（6-8月）。</p>
+                    </div>
+                <div style="margin-top:15px;">
+                        <span class="action-chip">成果</span>
+                        <p style="font-weight:700; color:var(--accent); display:inline;">Amazon会员日达峰值（7月）。</p>
+                    </div>
+                <div style="margin-top:15px;">
+                        <span class="action-chip">成果</span>
+                        <p style="font-weight:700; color:var(--accent); display:inline;">OEAK 深V成 Amazon 服装类第一（9月）。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>一、复盘过去3年，做对了什么</h1>
+            <h3>✅ 关键成功点总结</h3>
+            <div class="content-card">
+                <ol>
+                    <li><strong>找到了正确类目。</strong>聚焦 Everyday bra，主攻无痕文胸。这个类目竞争对手较弱，无痕文胸处于上升趋势，自带流量。</li>
+                    <li><strong>社媒能力。</strong>通过引进外部优秀公司的社媒人员进入公司，在学习摸索过程中，逐步形成了一套自己的打法。</li>
+                    <li><strong>聚焦。</strong>学会了聚焦，舍弃了那些我们没有机会、竞争对手很强的类目。</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- 02 TRAFFIC -->
+        <div class="slide">
+            <h1>二、流量型公司</h1>
+            <p><strong>定义：</strong>流量型公司，靠精准发现爆款、找到自带流量的类目，在获取流量上，无论是站外，还是站内，都有自己独特的获取流量的方法。</p>
+            <p style="color: var(--text-sub); margin-top: 10px;">铺货公司、精铺公司、在不同的类目间打一枪换一炮公司，都属于流量型公司。</p>
+            
+            <h3 style="margin-top: 40px;">现状审视</h3>
+            <p>过去两年，本质上我们还是一家流量型公司：</p>
+            <ul style="margin-top: 15px;">
+                <li>无痕文胸在 Everyday bra 类目中自带流量，竞争对手不强，而且体量够大。（产品自带流量）</li>
+                <li>主要通过社媒流量带动站内流量。（站外）</li>
+                <li>TikTok 闭环流量及外溢流量。（Tiktok）</li>
+                <li>站内广告流量，在产品推广初期，推动 listing 进入前 100 名，为社媒进入打下基础。（站内广告）</li>
+            </ul>
+        </div>
+
+        <div class="slide">
+            <h1>二、流量型公司</h1>
+            <h3>如何增长或守住基本盘？</h3>
+             <p style="color: var(--text-sub); margin-top: 10px;">作为一家流量公司，众多强劲竞争对手涌入</p>
+            <div class="content-card">
+                <ul>
+                    <li><strong>跟款能力：</strong>要有持续不断，找到自带流量的爆款产品的能力。</li>
+                    <li><strong>自研能力：</strong>自我创新/研发的产品，精准度要很高，减少盲目开发带来的浪费。</li>
+                    <li><strong>发现蓝海能力：</strong>能够不断发现下一个类似无痕文胸 Everyday 一样的类目，打不过就换一个赛道，找到另外一个自带流量、竞对不强、适合社媒推广的品类。</li>
+                    <li><strong>扩充社媒流量来源：</strong>扩充方向，不依赖于单一的 Ins 平台：
+                        <ul>
+                            <li><span class="highlight-bold">FACEBOOK</span> 上的 Reel、Post 和 Story</li>
+                            <li>Ins 走通广告模式，用广告来推爆 Ins 视频。</li>
+                            <li>在 YouTube 上找到有价值的网红，在长视频上进行发力。</li>
+                            <li>真正掌握 <span class="highlight-bold">TIKTOK</span> 的打法，能够做到底子不差的产品，我们都能够推爆到头部，<span class="highlight-bold">TIKTOK SHOP</span> 闭环收割流量，amazon 收获外溢流量。</li>
+                        </ul>
+                    </li>
+                    <li><strong>其他流量获取能力：</strong>类似 shecurve，不走正道，盗用红人视频引流到独立站。</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>二、流量型公司</h1>
+            <h3>3. 困难与挑战</h3>
+            <div class="grid-2">
+                <div>
+                    <p style="font-weight:700; margin-bottom:10px;">流量侧：</p>
+                    <ul style="font-size: 0.95rem;">
+                        <li>Tiktok shop 上的打法，还没有完全吃透。</li>
+                        <li>社媒 BD 团队的复制和扩充还未成功。</li>
+                        <li>社媒上的赛道越来越拥挤，公司内部多个团队竞争红人资源。</li>
+                        <li>运营广告能力很难有质的突破。</li>
+                    </ul>
+                </div>
+                <div>
+                    <p style="font-weight:700; margin-bottom:10px;">产品侧：</p>
+                    <ul style="font-size: 0.95rem;">
+                        <li>目前已有产品的优化速度和效果，并不尽人意。品类人员负责的产品太多，并不专注。品类的很多问题，最终要解决，还是需要高层去盯和突破，但高层精力有限。</li>
+                        <li>能跟款的爆款越来越少，目前都是其他人跟我们的爆款。</li>
+                        <li>跟款 HSIA 和 Inlyric 的爆款，推成功的难度非常大。</li>
+                        <li>品牌产品布局杂乱。</li>
+                    </ul>
+                </div>
+            </div>
+            <p style="margin-top: 30px; text-align: center; border-top: 1px solid var(--border); padding-top: 20px; font-weight: 700;">结论：我们可以去成为一家流量型公司，“找到合适的产品”+“为产品找到流量”，在这条路上狂奔。</p>
+        </div>
+
+        <!-- 03 PRODUCT COMPANY -->
+        <div class="slide">
+            <h1>三、产品为导向的品牌公司</h1>
+            <p><strong>定义：</strong>专心耕耘于某一个行业，某一个品类，几十年都做同一个行业，在这个类目中，不断优化升级产品。</p>
+            <div class="grid-2">
+                <div class="content-card">
+                    <p><strong>产品公司：</strong>老板常沟通上下游伙伴、工厂、行业人士，想的是产品如何升级。</p>
+                </div>
+                <div class="content-card">
+                    <p><strong>流量型公司：</strong>老板常参加电商论坛、会议，研究流量来源打法。</p>
+                </div>
+            </div>
+            <p><em>案例：HSIA, CRZ Yoga都是产品型公司, CES（全球消费电子）的参展厂商也是产品型公司，几十年专研某一类产品，为4天左右的展览花费500万人民币以上，为了在展会上将最新的产品推向市场。</em></p>
+        </div>
+
+        <div class="slide">
+            <h1>三、产品为导向的公司</h1>
+            <div class="grid-2">
+                <div>
+                    <h3>核心画像</h3>
+                    <ul style="font-size: 0.95rem;">
+                        <li>深耕产品，只做一个行业。</li>
+                        <li>研发部门专业且强大。</li>
+                        <li>重视客户、市场的每一个反馈，以解决客户的每一个痛点为己任，不断升级推出符合市场需求的产品。</li>
+                        <li>以产品赢得消费者的心，让产品自带流量。</li>
+                        <li>公司对外的宣传，不是去讲情怀，而是讲自己的产品有多优秀。</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>核心动作</h3>
+                    <ul style="font-size: 0.95rem;">
+                        <li>专利布局</li>
+                        <li>产品面料不断研发</li>
+                        <li>参加业界展会</li>
+                        <li>产品宣传（而非品牌宣传）</li>
+                        <li>产品是绝对核心，辅以市场宣传+流量引入</li>
+                    </ul>
+                </div>
+            </div>
+            <p style="margin-top: 40px;"><strong>路径：</strong>产品公司显然不是一两年就可以成功的，需要静得下心，抵制住挣快钱诱惑，投入研发，历经多年的优化与调整，形成自己的研发体系，不断推出升级产品。坚持以产品为核心，以产品质量在竞争中取胜，随着口碑传播，从产品公司变成品牌公司。</p>
+        </div>
+
+        <!-- 04 EMOTIONAL -->
+        <div class="slide">
+            <h1>四、情感为导向的品牌公司</h1>
+            <p><strong>特征：</strong>产品很普通，卖产品主要靠讲故事，给客户提供情绪价值。行业内这类公司通常在美国，因为受限于文化差异，中国人很难跟美国人讲故事、情感。</p>
+            <div class="content-card">
+                <ul>
+                    <li>注重品牌故事，消费者为情怀买单。宣传内容跟人生、生活态度、价值观挂钩。</li>
+                    <li>鼓吹宣扬一种生活态度/价值观（如：穿了我的文胸，你就无所畏惧了）。</li>
+                    <li>价格通常很高，走高利润模式。</li>
+                    <li>通常还会找契合品牌风格的明星代言。</li>
+                </ul>
+            </div>
+            <p><strong>案例：</strong>可口可乐（普通糖水卖出生活态度）、Victoria's Secret（性感fashion属性，但随着社会环境幻化，难以挽回下滑趋势）、Skims, HoneyLove, ThirdLove, shapermint等美国本土公司，虽然在产品上也解决了消费者的一部分痛点，但更多还是售卖情绪价值。各种奢侈品牌公司产品一般，是绝对的情绪价值提供者。Nike、Adidas这些超大型品牌公司不在关注之列。</p>
+        </div>
+
+        <div class="slide">
+            <h1>四、情感导向的挑战</h1>
+            <h3>我们为何很难做成情感导向的品牌公司？</h3>
+            <ol>
+                <li>这类虚无缥缈，不接地气的情感/精神宣传，我们一家中国基因的公司，很难做到（不理解美国文化）。</li>
+                <li>社会环境发生变化，宣传的精神若不再被接受，下滑颓势难以挽回。</li>
+                <li>文胸偏功能性，客户更关注功能，而不是情绪价值。</li>
+                <li>以产品为核心，解决客户痛点，我们发展得更久远一点。</li>
+            </ol>
+            <div style="margin-top: 40px; background: #000000 !important; color: #ffffff !important; padding: 30px; border-radius: 4px; text-align: center;">
+    <p style="font-weight: 700; font-size: 1.2rem; color: #ffffff !important;">结论：我们做不成一家提供情绪价值的品牌公司，我们更可能的路径是，依靠产品取胜，深耕产品，成为一家产品公司，也许因为产品优势，最终成为被美国消费者认可的品牌公司。</p>
+            </div>
+        </div>
+
+        <!-- 05 VS -->
+        <div class="slide">
+            <h1>五、优势对比分析</h1>
+            <div class="vs-grid">
+                <div>
+                    <h2 style="font-size: 1.2rem;">美国本土品牌</h2>
+                    <p style="font-size: 0.8rem; color: #999; margin-bottom: 20px;">(Honeylove, eby, ThirdLove, Skims)</p>
+                    <ul style="font-size: 0.9rem;">
+                        <li>理解客户，产品开发/研发更契合本土市场</li>
+                        <li>尺码把控比较精准</li>
+                        <li>擅长营销、讲故事</li>
+                        <li>容易和当地机构组织、大红人合作</li>
+                        <li>进入线下市场较为容易</li>
+                        <li>擅长制作内容，与客户互动</li>
+                    </ul>
+                </div>
+                <div class="vs-divider"></div>
+                <div>
+                    <h2 style="font-size: 1.2rem;">中国公司</h2>
+                    <p style="font-size: 0.8rem; color: #999; margin-bottom: 20px;">(我们、千洛 crz yoga 等)</p>
+                    <ul style="font-size: 0.9rem;">
+                        <li>强在运营及广告能力（线上广告能力）</li>
+                        <li>供应链效率高</li>
+                        <li>产品优化的速度</li>
+                        <li>批量网红合作的能力和效率</li>
+                        <li>运营成本低</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="grid-2" style="margin-top: 30px; border-top: 1px solid var(--border); padding-top: 20px;">
+                <p style="font-weight:700;">总结：美国品牌擅长讲故事、搞品宣</p>
+                <p style="font-weight:700;">总结：中国公司勤奋、吃苦、逻辑性强，擅长数据分析、改进产品。</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>五、核心优势与目标</h1>
+            <p><strong>核心优势：</strong>作为中国公司，在产品的优化升级上，有能力做到快速和精准（碾压本土品牌）。HoneyLove 等品牌虽然能研发新品，但新品改善和优化很弱，因为这需要大量人力投入，这恰恰十中国公司的优势。</p>
+            <div class="content-card" style="border-left: 4px solid var(--accent);">
+                <h3 style="margin-top: 0;">强制目标：</h3>
+                <p>在未来，我们的产品，在 Amazon 上的 <strong>review</strong>，一定是要：</p>
+                <ul style="margin-top: 10px;">
+                    <li>高于美国本土品牌</li>
+                    <li>高于中国竞争对手（因为我们是专业产品公司，大部分中国对手是流量型公司）</li>
+                </ul>
+                <p style="color: var(--accent); font-weight: 700; margin-top: 15px;">如果没有做到这点，我们的产品研发部门就是不合格的。</p>
+            </div>
+        </div>
+
+        <!-- 06 VISION -->
+        <div class="slide">
+            <h1>六、我们的愿景</h1>
+            <p>目标：成为一家产品公司，也许将来是一家品牌公司</p>
+            <h3 style="margin-top: 40px;">核心商业模型：三角形要素</h3>
+            <p>1. 产品（核心基础）+ 2. 流量（强大获取能力）+ 3. 品牌宣传（赋能）</p>
+            
+            <div class="grid-2">
+                <div class="content-card">
+                    <p style="font-weight:700;">中国公司的优势利用：</p>
+                    <p style="font-size: 0.9rem;">产品研发、优化和迭代上更强、更快；流量获取效率更高，成本更低。</p>
+                </div>
+                <div class="content-card">
+                    <p style="font-weight:700;">美国本地团队的作用：</p>
+                    <p style="font-size: 0.9rem;">产品更本地化，契合消费者需求；品牌宣传更本地化，获得消费者认可；直接流量获取、内容创作上提供帮助。</p>
+                </div>
+            </div>
+            <p style="font-size: 0.9rem; color: #999; margin-top: 10px;">虽然面临成本较高、流程复杂、沟通效率低的问题，但这是必要投入，可以帮助我们拉开和中国竞争对手的差距，形成一定宽度的护城河。</p>
+        </div>
+
+        <div class="slide">
+            <h1>六、消费者印象愿景</h1>
+            <p>我们不讲故事，不讲情感，只讲产品。依靠产品取胜，辅以中国供应链及运营优势，加以美国本如花对产品研发、流量获取以及产品宣传的支持。</p>
+            <p>我们期待消费者对我们的印象是：</p>
+            <div class="content-card">
+                <ul style="font-size: 1rem;">
+                    <li>专业的文胸品牌公司。</li>
+                    <li>产品质量优秀，针对不同的人群解决了很多痛点。</li>
+                    <li>尺码体系很精准，买来的文胸很合身。</li>
+                    <li>性价比超高的，质量比美国品牌优秀，价格只是他们一半。</li>
+                    <li>会不断推出升级产品的，而且升级产品的速度很快，一代比一代优秀。</li>
+                    <li>可以信赖一辈子的文胸品牌。</li>
+                </ul>
+            </div>
+            <h2 style="text-align: center; margin-top: 40px; letter-spacing: 2px;">“一辈子买文胸，选我们，就对了”</h2>
+        </div>
+
+        <!-- 07 LAYOUT -->
+        <div class="slide">
+            <h1>七、产品布局</h1>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="stage-label">1. 产品品牌要专业</div>
+                    <p>必须专业、聚焦。文胸类目，即使是Everyday bra类目也有很多细分产品线，如果一个品牌什么都卖，那它是一个卖场，消费者无粘性，难以形成对该品牌的认知与记忆。</p>
+                    <p style="font-size: 0.9rem; color: #777;">案例：Hanes (Bali) 针对不用客户群体与用户需求，形成文胸的品牌矩阵，是线下文胸市场的巨无霸，在所有超市中售卖；CRZ Yoga (Essenther是其聚合独立站) 针对不同产品线进行多品牌布局，愿景是覆盖女性生命中的每一个阶段，针对不同客群、人生阶段，形成巨大的品牌矩阵，但每一个品牌都很聚焦。</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="stage-label">2. 做高性价比的产品，不做高端产品</div>
+                    <p>放低姿态，走中低端性价比路线，依靠产品质量、价格赢得市场。</p>
+                    <p style="font-size: 0.9rem; color: #777;">买我们产品的人群，本身也不是高端人群，他们是中低收入人群，是注重性价比的。</p>
+                    <p style="font-size: 0.9rem; color: #777;">哪一天Lululemon、Alo这些品牌推出无痕文胸，高端消费者都会去这些品牌购买。</p>
+                    <p style="font-size: 0.9rem; color: #777;">主动购买我们产品的那部分消费者，一定不是因为我们产品的情感属性来购买，而是因为我们的产品质量属性、价格属性、库存充足，才来购买。</p>
+                    <p style="font-size: 0.9rem; color: #777;">被动购买的消费者，则是被我们流量大量击中，瞬间被转化，他们产生购买行为也是因为：我们的产品评价好，价格好，品牌专业。</p>
+                </div>
+            </div>
+        </div>
+
+         <div class="slide">
+            <h1>七、产品布局</h1>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="stage-label">3. 产品线布局（专业）</div>
+                    <p>我们产品线布局有一个原则：做一个产品线，必须全力以赴；或者成功，成为头部品牌（行业前三）；或者失败，止损退出。我们忌讳：浅尝则止，未尽全力，轻易言败。</p>
+                    <p>每一个类目，每一个产品线，竞争都是激烈的，今天不激烈，明天也会激烈。无痕文胸就是一个案例，随着我们在这个类目的成功，越来越多的优秀竞争者进入，激烈的竞争是不可避免的，但这就是人生常态。我们不能“打一枪换一炮，打不过就跑”，无痕文胸不行了，我们就换个其他类目去做。人这一辈子，总是要有点骨气的。</p>
+                    <p>文胸子线很多，我们不可能覆盖所有的产品线。再聪明的人精力都有限，也不是无所不能，什么都能成功。公司也一样，也不是针对每一个业务，喊喊口号、定定目标就能成功的。</p>
+                    <p>衡量目前公司的实际实力状况，我们要承认我们公司还不是很强，我们要设定脚踏实地的目标和方向，勿好高骛远，定一大堆不可能实现的目标。</p>
+                   
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>七、产品布局</h1>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="stage-label">4. 可能的产品线方向：</div>
+                    <p>无痕+周边（透肤袜、轻塑裤、内裤）</p>
+                    <p style="font-size: 0.9rem; color: #777;">舒适+支撑之间平衡</p>
+                    <p style="font-size: 0.9rem; color: #777;">面料创新</p>
+                    <p style="font-size: 0.9rem; color: #777;">尺码优化（持续）</p>
+                    <p style="font-size: 0.9rem; color: #777;">解决痛点</p>
+                    <p style="font-size: 0.9rem; color: #777;">创新设计（可以抄国内）</p>
+                    <p>大码解决方案（不分工艺）</p>
+                    <p style="font-size: 0.9rem; color: #777;">HSIA</p>
+                    <p style="font-size: 0.9rem; color: #777;">无痕大码</p>
+                    <p style="font-size: 0.9rem; color: #777;">无钢圈大码</p>
+                    <p style="font-size: 0.9rem; color: #777;">CRZ的delimira</p>
+                    <p>简约式时尚：（minimalist ）</p>
+                    <p style="font-size: 0.9rem; color: #777;">时尚、舒适、美丽、Skims平替，但不是过于性感和美丽</p>
+                    <p style="font-size: 0.9rem; color: #777;">涵盖CRZ 的Inlyric</p>
+                    <p style="font-size: 0.9rem; color: #777;">（CRZ Dobreva 品牌也纳入进来？）</p>
+                    <p>未来，我们也许可以覆盖到：功能性文胸/运动型文胸/粘性文胸/少女文胸/小胸文胸，但精力有限，把这些留给未来的我们。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 08 BRAND & CHANNEL - REVISED -->
+        <div class="slide">
+            <h1>八、品牌布局 / 销售渠道布局</h1>
+            <h3 style="margin-top:0;">1. 渠道布局</h3>
+            <div class="brand-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="brand-item">
+                    <span class="brand-tag">主要战场</span>
+                    <p><strong>Amazon</strong>（重点）</p>
+                </div>
+                <div class="brand-item">
+                    <span class="brand-tag">战略地位</span>
+                    <p><strong>Tiktok</strong>（战略重点）</p>
+                </div>
+                <div class="brand-item">
+                    <span class="brand-tag">拓展方向</span>
+                    <p><strong>Walmart</strong>等达到一个规模的销售渠道（一盘货，卖天下）</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 40px;">2. 每条产品线双品牌布局</h3>
+            <p>每一条产品线，我们都将布局两个品牌，而不是一个品牌。在公司发展的这个阶段，Amazon和Tiktok依旧是我们的主力战场，在这两个渠道上，单品牌布局，存在着巨大的风险。</p>
+            </div>
+
+          <div class="slide">
+            <h1>八、品牌布局：双线策略</h1>
+            <div class="grid-2">
+                <div class="content-card" style="border-left: 4px solid #CCC;">
+                    <p style="font-weight: 700; margin-bottom: 10px; color: #666;">单品牌布局的弊端：</p>
+                    <ul style="font-size: 0.85rem; line-height: 1.4;">
+                        <li>看中的产品线潜力巨，但若团队不给力，切换成本高，时间巨大浪费，风险巨大。</li>
+                        <li>头部坑位多，单品牌很难占据尽可能多的坑位，坑位易被竞对抢占。</li>
+                        <li>单品牌运作存在巨大的不可抗拒的账号、品牌风险。</li>
+                        <li>单品牌运作，库存风险高。</li>
+                    </ul>
+                </div>
+                <div class="content-card" style="border-left: 4px solid var(--accent);">
+                    <p style="font-weight: 700; margin-bottom: 10px; color: var(--accent);">双品牌布局的好处：</p>
+                    <ul style="font-size: 0.85rem; line-height: 1.4;">
+                        <li>执行能力不同，提升成功概率。</li>
+                        <li>风险隔离，一个品牌出问题不影响另外一个。</li>
+                        <li>避免目前四个品牌过度竞争。</li>
+                        <li>便于横向数据对比，准确理解业务现状。</li>
+                        <li>形成鲜明特色（如OEAK深V，Vertvie尺码精准）。</li>
+                        <li>增加被运气砸中的概率。</li>
+                        <li>库存风险降低。</li>
+                        <li>良性竞争，互相促进进步。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>八、品牌布局：三条产品线</h1>
+            <h3 style="margin-top:0;">三条产品线方向，需要八个品牌</h3>
+            <p>我们除掉三条产品线布局6个品牌外，我们可能还会布局另外2个品牌，以低价+组合方式，阻击创荣的两个品牌。</p>
+            
+            <div class="brand-grid">
+                <div class="brand-item" style="border-color: var(--accent);">
+                    <span class="brand-tag">无痕文胸＋舒适周边</span>
+                    <p><strong>OEAK、Vertvie</strong></p>
+                </div>
+                <div class="brand-item" style="border-color: var(--accent);">
+                    <span class="brand-tag">大码解决方案</span>
+                    <p><strong>Prokloud、Brand5</strong></p>
+                </div>
+                <div class="brand-item" style="border-color: var(--accent);">
+                    <span class="brand-tag">简约时尚 (Minimalist)</span>
+                    <p><strong>Letsjoli、Brand6</strong></p>
+                </div>
+                <div class="brand-item">
+                    <span class="brand-tag">极致性价比 (战略阻击)</span>
+                    <p><strong>Brand7、Brand8</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>八、OEAK 品牌定位解析</h1>
+            <p>虽然OEAK目前是Everyday的市场份额最大的品牌，但我们要清醒地明白，这个结果，并不是因为OEAK品牌力有多强，产品有多好，而是在过往2年的运作过程中，Amazon上 Everyday bra生态不断变化发展，最终导致流量选择了它，成为市场份额最高的一个amazon品牌。它是一个结果，但并不是最初的目标。</p>
+            
+            <div class="grid-2" style="margin-top: 20px;">
+                <div class="content-card">
+                    <p style="font-weight: 700; margin-bottom: 15px;">OEAK成为份额最高品牌的成因：</p>
+                    <ul style="font-size: 0.9rem;">
+                        <li>不同运营团队</li>
+                        <li>不同社媒团队</li>
+                        <li>平台机遇</li>
+                        <li>Tiktok Shop流量OEAK店铺的外溢</li>
+                        <li>上新产品、推广节奏的不同</li>
+                        <li>其他偶然因素</li>
+                    </ul>
+                </div>
+                <div class="content-card" style="background: var(--highlight);">
+                    <p style="font-weight: 700; margin-bottom: 15px;">核心清醒认知：</p>
+                    <p style="font-size: 0.9rem;">各种因素，导致最后OEAK成为Amazon市场份额最高的品牌，它是一个<strong>生态最终选择的结果</strong>。</p>
+                    <p style="font-size: 0.9rem; margin-top: 10px;">流量会选择OEAK，生态会选择OEAK，在运作的过程中，它们也可能抛弃OEAK。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>八、OEAK品牌定位解析</h1>
+            <div class="content-card" style="margin-top: 20px; border-top: 4px solid var(--primary);">
+                <p>这也为什么我们<strong>不会定位OEAK为我们一个唯一的超级大品牌</strong>，它只是我们品牌矩阵中的一员，只是目前市场份额占有率最高而已。最终它能否真正在位巨无霸品牌，还要看团队的努力，运气的眷顾，最终消费者是否认可接受它。</p>
+                <p style="font-weight: 700; margin-top: 15px; color: var(--accent);">
+                    所以，OEAK不会成为我们的唯一超级主品牌，而是品牌矩阵中众多品牌的一员；它可能最优秀，也可能被其他品牌赶超。
+                </p>
+            </div>
+        </div>
+
+        <!-- 09 GOAL -->
+        <div class="slide">
+            <h1>九、奋斗目标 (2-3年)</h1>
+            <p>众多品牌因为产品质量的绝对优秀，被消费者认可；成为 Everyday bra 线上市场的绝对主导者、领先者。</p>
+            
+            <table>
+                <thead>
+                    <tr><th>市场</th><th>当前市占率</th><th>目标市占率</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Amazon US</td><td>13%</td><td><strong>18–20%</strong></td></tr>
+                    <tr><td>TikTok US</td><td>15%</td><td><strong>20–25%</strong></td></tr>
+                    <tr><td>其他/线下</td><td>-</td><td>渗透/开拓</td></tr>
+                </tbody>
+            </table>
+            
+            <p style="margin-top: 30px;">我们的模板：1. CRZ Yoga, 2. Bali (Hanes)</p>
+            <div style="text-align: center; margin-top: 40px;">
+                <h2 style="color: var(--accent);">期许能够早日突破 20亿人民币 的销售额</h2>
+            </div>
+        </div>
+
+        <!-- 10 TODO -->
+        <div class="slide">
+            <h1>十、2026年重点突破 (1-10)</h1>
+            <div class="grid-2">
+                <ol style="font-size: 0.9rem;">
+                    <li>八个专业品牌布局完成、团队 ready（一年内几乎完不成的任务，可能需要 2-3 年）。</li>
+                    <li>不同的产品线，组建专业的产品团队。</li>
+                    <li>打造一个产品优化及升级体系（开发相应的系统，借助 AI、自动化、智能体等相关工具），能够快速收集、分析、跟踪客户反馈的痛点，实现对产品的快速优化。</li>
+                    <li>能够领先竞争对手，不断快速推出升级迭代产品。</li>
+                    <li>尺码系统更加精准。</li>
+                </ol>
+                <ol start="6" style="font-size: 0.9rem;">
+                    <li>面料的研究，推出自己的专属面料。</li>
+                    <li>在研发创新产品方面，有所收获。</li>
+                    <li>TikTok Shop 打法成型，真正掌握 Tiktok 的打法。</li>
+                    <li>布局更多品牌进入 TK，并运作成功。</li>
+                    <li>扩充其他非 Ins 的社媒流量来源，为 Amazon 引流。</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h1>十、2026年重点突破 (11-20)</h1>
+            <div class="grid-2">
+                <ol start="11" style="font-size: 0.9rem;">
+                    <li>能够有效复制和裂变社媒 BD 团队。</li>
+                    <li>OEAK 的深V大爆款打造成巨无霸。</li>
+                    <li>透肤袜全年大项目。</li>
+                    <li>抹胸全年大项目。</li>
+                    <li>HSIA 和 Inlyric 系列产品，全力以赴。</li>
+                </ol>
+                <ol start="16" style="font-size: 0.9rem;">
+                    <li>Amazon、Tiktok 之外其他市场的初步渗透。</li>
+                    <li>品牌宣传-组建专业的品牌营销团队，启动对产品的品牌宣传。</li>
+                    <li>美国本地化团队的建立、支持：网红建联/直播尝试/研发支持/视觉支持/本地刷存在感。</li>
+                    <li>不断升级现有团队实力，使各个团队更强。</li>
+                    <li>实现对各个团队进行更精准的考核与评估。</li>
+                </ol>
+            </div>
+            <div style="font-size: 0.75rem; color: #999; margin-top: 30px; border-top: 1px solid #EEE; padding-top: 10px;">
+                *作者注：以上所列的所有任务，基本是不可能在2026年全部完成的；但作为一次头脑风暴，我们把2026年想做的事情，先列出来，我们再来挑出最优价值，最重要的事情，作为2026年的目标，去100%完成。
+            </div>
+        </div>
+
+        <!-- 11 DECISION -->
+        <div class="slide">
+            <h1>核心决策点</h1>
+            <h2 style="color: var(--accent); font-size: 1.2rem; margin-bottom: 40px;">（这也是这次我们需要探讨确定的点）</h2>
+            
+            <div class="content-card" style="border: none; background: #fdfdfd; padding: 0;">
+                <div class="timeline-container">
+                    <div class="timeline-item">
+                        <p style="font-weight: 700; font-size: 1.15rem;">1. 我们应该成为一家流量型公司，还是产品型公司，还是价值营销型公司。</p>
+                        <p style="font-size: 0.95rem; color: #888;">（我目前偏向产品公司，但这不是最终答案，欢迎大家探讨）</p>
+                    </div>
+                    <div class="timeline-item">
+                        <p style="font-weight: 700; font-size: 1.15rem;">2. 我们的产品线布局-在2026年甚至2027年，哪些产品线值得我们做？</p>
+                    </div>
+                    <div class="timeline-item">
+                        <p style="font-weight: 700; font-size: 1.15rem;">3. 确定了产品线，我们进行品牌布局，以及渠道布局。</p>
+                    </div>
+                    <div class="timeline-item">
+                        <p style="font-weight: 700; font-size: 1.15rem;">4. 在已经确定了上述1、2、3点后，我们就要来看2026年具体的to do：</p>
+                        <p style="font-size: 0.95rem; margin-top: 10px;">在产品、流量、营销、团队组织等各方面，我们可以重点突破哪些事情？我在ppt中所列的各个to do，只是非常粗略的，也不是最终的结论。需要大家各抒己见，提出自己的创意和想法。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-footer">
+        <div class="slide-count" id="slideCount">1 / 28</div>
+        <button class="nav-btn" onclick="prevSlide()" title="Previous">❮</button>
+        <button class="nav-btn" onclick="nextSlide()" title="Next">❯</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const progress = document.getElementById('progress');
+        const countDisplay = document.getElementById('slideCount');
+
+        function updateDeck() {
+            slides.forEach((s, i) => {
+                s.classList.toggle('active', i === currentSlide);
+            });
+            const pWidth = ((currentSlide + 1) / slides.length) * 100;
+            progress.style.width = pWidth + '%';
+            countDisplay.innerText = `${currentSlide + 1} / ${slides.length}`;
+        }
+
+        function nextSlide() {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                updateDeck();
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                updateDeck();
+            }
+        }
+
+        function downloadHTML() {
+            const content = document.documentElement.outerHTML;
+            const blob = new Blob([content], {type: 'text/html'});
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = '2026_Strategic_Meeting.html';
+            a.click();
+        }
+
+        window.addEventListener('keydown', e => {
+            if (e.key === 'ArrowRight' || e.key === ' ') nextSlide();
+            if (e.key === 'ArrowLeft') prevSlide();
+        });
+
+        // Initialize
+        updateDeck();
+    </script>
+
+</body></html>
